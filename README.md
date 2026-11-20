@@ -8,6 +8,8 @@ La web estable **02.2.2 BETA r4 no se ha modificado**.
 
 Incluye correcciones de cámaras Seguimiento/Dron, vallas, arco inicial de Sa Calobra,
 traducciones, filtro de edificios próximos a la carretera y altura de señales.
+Ajuste de interfaz 20/11: barra con **12 recuadros de marcha a ancho completo** en lugar de quedar agrupados a la izquierda (CSS TEST únicamente).
+
 **Pendiente:** solapamiento de superficies al inicio de Sa Calobra, contacto de rueda
 en los primeros metros y pruebas físicas con rodillo T-SOX. Usar modo demo para probar.
 La API de historial/Strava no está implementada en este sitio estático.
