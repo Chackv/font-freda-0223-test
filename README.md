@@ -13,7 +13,7 @@ en los primeros metros y pruebas físicas con rodillo T-SOX. Usar modo demo para
 La API de historial/Strava no está implementada en este sitio estático.
 
 Por seguridad, esta web utiliza nombres de almacenamiento separados para perfiles,
-dispositivos, IndexedDB y caché; no usa los de la r4 que está en el mismo dominio GitHub Pages.
+selección de ruta, dispositivos, IndexedDB y caché; no usa los de la r4 que está en el mismo dominio GitHub Pages.
 El motor de audio y sus sonidos son los mismos que en la r4, con las rutas de archivos
 ajustadas al nuevo sitio. Se mantienen licencias y atribuciones.
 
