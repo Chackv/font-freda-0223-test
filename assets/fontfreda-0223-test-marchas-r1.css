@@ -1,6 +1,6 @@
-/* Font Freda 02.2.3 TEST — barra de 12 marchas a ancho completo.
- * La interfaz y el motor de cambios siguen teniendo exactamente 12 marchas.
- * Elimina únicamente el límite visual de 9px por segmento de la beta anterior.
+/* Font Freda 02.2.3 TEST — barra de 6 marchas a ancho completo.
+ * La interfaz y el motor de cambios muestran las 6 marchas configuradas.
+ * Cada segmento ocupa una sexta parte del ancho disponible.
  */
 .hud-power .gearbox .g-ticks {
   display: grid;
@@ -8,7 +8,7 @@
   max-width: 100%;
   min-width: 0;
   flex: 1 1 100%;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: clamp(2px, .35vw, 5px);
   align-items: center;
   overflow: hidden;
